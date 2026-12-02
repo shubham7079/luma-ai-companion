@@ -1,0 +1,24 @@
+# Android / Gradle generated files
+.gradle/
+.kotlin/
+.idea/
+**/build/
+local.properties
+captures/
+*.hprof
+*.apk
+*.aab
+
+# Local runtime data and build outputs
+/work/
+/outputs/
+/backend/data/
+
+# Secrets, signing credentials, and environment overrides
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+key.properties
+secrets.properties
